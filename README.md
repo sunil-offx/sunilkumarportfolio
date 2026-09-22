@@ -23,10 +23,12 @@ Single-page, dark-theme portfolio built with **plain HTML/CSS/JS** — no framew
 ## Repo layout
 
 ```
-index.html     full site (structure, styles, behavior)
-profile.png    headshot (CSS grayscale filter)
-resume.pdf     linked from the hero CTAs
-README.md      this file
+index.html         full site markup & structure
+style.css          custom dark design system & responsive styling
+script.js          dynamic interactions, canvas neural background & modals
+New_Profile.png    headshot image
+resume.pdf         linked from hero and preview modal
+README.md          project documentation
 ```
 
 ## Run locally
