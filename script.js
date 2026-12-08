@@ -384,6 +384,32 @@ document.addEventListener('DOMContentLoaded', () => {
   const projectModalClose = document.getElementById('project-modal-close');
 
   const projectDetailsMap = {
+    'brain-tumor-mri': {
+      title: 'Brain Tumor Analyzing System (MRI Scan)',
+      badge: 'Computer Vision & Medical AI',
+      content: `
+        <div style="display:flex; flex-direction:column; gap:1.2rem;">
+          <p>An end-to-end deep learning pipeline for automated analysis of brain MRI scans, assisting in tumor screening, multi-class classification, and interpretable region localization.</p>
+          <div style="background:rgba(255,255,255,0.04); padding:1rem; border-radius:10px; border:1px solid rgba(255,255,255,0.08);">
+            <h4 style="color:var(--primary); margin-bottom:0.4rem;">System Architecture &amp; Pipeline:</h4>
+            <ul style="padding-left:1.2rem; color:var(--text-secondary); line-height:1.6;">
+              <li><strong>MRI Preprocessing:</strong> Skull-region cropping, contrast normalization, noise filtering, and slice resizing via OpenCV &amp; NumPy.</li>
+              <li><strong>Deep Learning Classifier:</strong> Convolutional Neural Network (CNN) with transfer learning to classify MRI scans across tumor types (Glioma, Meningioma, Pituitary, and No Tumor).</li>
+              <li><strong>Explainability (XAI):</strong> Grad-CAM activation heatmaps highlighting suspicious tumor regions on MRI slices for clinical interpretability.</li>
+              <li><strong>Inference Interface:</strong> Interactive upload and diagnostic report workflow displaying predicted class confidence and overlay visualizations.</li>
+            </ul>
+          </div>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">Deep Learning</span>
+            <span class="tech-tag">CNN</span>
+            <span class="tech-tag">OpenCV</span>
+            <span class="tech-tag">Grad-CAM</span>
+            <span class="tech-tag">Medical Imaging</span>
+          </div>
+        </div>
+      `
+    },
     'voter-verifier': {
       title: 'Voter Identity Verifier System',
       badge: 'Computer Vision & Microservices',

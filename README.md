@@ -10,6 +10,7 @@ Single-page, dark-theme portfolio built with **plain HTML/CSS/JS** — no framew
 
 | Project | Focus |
 | --- | --- |
+| **Brain Tumor Analyzing System (MRI Scan)** | Deep learning MRI preprocessing, multi-class tumor classification, and Grad-CAM visual localization |
 | **Voter Identity Verifier** | Dockerized identity verification with CNN face matching (ResNet-50), OCR, AWS S3, CI/CD |
 | **Personalized RAG System** | Document ingestion → chunking → embeddings → FAISS retrieval → LLM responses |
 | **Velan Pannai** (team) | Farm-to-consumer dairy e-commerce in React (listings, cart, checkout) |
